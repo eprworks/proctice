@@ -1,0 +1,48 @@
+{
+  "office": {
+    "name": "ㄴㄹㄹㅇㅁㄴㄹ",
+    "ceo": "ㅁㅇㄹㄻ",
+    "position": "ㅁㅇㄻㅇㄹ",
+    "phone": "afdff",
+    "mobile": "afafd",
+    "regNo": "afafda",
+    "bizNo": "",
+    "address": "afdsffa",
+    "kakao": "",
+    "slogan": "",
+    "callMobile": true,
+    "logo": "",
+    "photo": ""
+  },
+  "area": "청운·신문로·화동",
+  "color": "#1f5fd1",
+  "regions": [
+    {
+      "code": "11110",
+      "name": "서울 종로구"
+    }
+  ],
+  "groups": [
+    {
+      "name": "청운",
+      "code": "11110",
+      "dongs": [
+        "청운동"
+      ]
+    },
+    {
+      "name": "신문로",
+      "code": "11110",
+      "dongs": [
+        "신문로2가"
+      ]
+    },
+    {
+      "name": "화동",
+      "code": "11110",
+      "dongs": [
+        "화동"
+      ]
+    }
+  ]
+}
